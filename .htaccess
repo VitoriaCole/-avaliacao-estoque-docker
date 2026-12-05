@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(\.|Dockerfile$|docker-compose\.yml$|banco\.sql$|README\.md$|config\.php$)">
+    Require all denied
+</FilesMatch>
